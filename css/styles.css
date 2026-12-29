@@ -264,7 +264,7 @@ embed {
     border: 1px solid rgba(0,0,0,0.05);
 }
 
-/* Bio section: headshot floats right so the hero (name, role, tagline,
+/* Bio section: headshot floats right so the hero (name, role,
  * contact) and then the bio text wrap around it naturally. */
 .headshot {
     float: right;
@@ -275,6 +275,8 @@ embed {
 
 .bio-contact {
     margin: 0 0 36px;
+    border-left: 3px solid #0891b2;
+    padding-left: 14px;
     font-style: normal;
     font-size: 1.21rem;
     line-height: 1.5;
@@ -305,7 +307,7 @@ embed {
     margin-bottom: 1.2em;
 }
 
-/* Hero: name, role and tagline at the top of the page, left of the photo */
+/* Hero: name, role and contact at the top of the page, left of the photo */
 .hero {
     margin: 40px 0 10px 10px;
 }
@@ -324,14 +326,6 @@ embed {
     font-weight: 400;
     line-height: 1.45;
     color: #444444;
-    margin: 0 0 20px;
-}
-
-.hero-tagline {
-    font-size: 1.32rem;
-    font-weight: 300;
-    line-height: 1.5;
-    color: #1a1a1a;
     border-left: 3px solid #0891b2;
     padding-left: 14px;
     margin: 0 0 22px;
@@ -396,10 +390,6 @@ embed {
   height: auto;
   padding-top: 20px;
   max-width: 100%;    /* prevents overflow */
-}
-
-.project-item .cgm-schematic {
-    width: 40%;
 }
 
 .project-item .gas-fraction-plot {
@@ -623,7 +613,8 @@ a:has(img) {
         text-align: center;
     }
 
-    .hero-tagline {
+    .hero-role,
+    .bio-contact {
         border-left: none;
         padding-left: 0;
     }
@@ -711,8 +702,8 @@ a:has(img) {
         font-size: min(2.64rem, 9.5vw);
     }
 
-    .hero-tagline {
-        font-size: 1.1rem;
+    .hero-role,
+    .bio-contact {
         border-left: none;
         padding-left: 0;
     }
